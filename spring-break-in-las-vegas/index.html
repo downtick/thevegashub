@@ -66,6 +66,26 @@
   .hol-band{ text-align:center; margin:52px 0 8px; padding:36px 22px; border-radius:16px;
     background:linear-gradient(135deg, rgba(6,182,212,.13), rgba(251,146,60,.11)); border:1px solid rgba(6,182,212,.32); }
 </style>
+<style>
+  .hol-cta{ position:relative; overflow:hidden; animation:vhBreathe 3.4s ease-in-out infinite; }
+  .hol-cta::after{ content:""; position:absolute; top:-45%; bottom:-45%; left:-35%; width:34%;
+    transform:skewX(-18deg) translateX(-170%); pointer-events:none;
+    background:linear-gradient(90deg, transparent, rgba(251,146,60,.38) 35%, rgba(6,182,212,.55) 65%, transparent);
+    filter:blur(7px); mix-blend-mode:screen; animation:vhSweep 3.4s ease-in-out infinite; }
+  @keyframes vhSweep{ 0%, 18%{ transform:skewX(-18deg) translateX(-170%); } 62%, 100%{ transform:skewX(-18deg) translateX(560%); } }
+  @keyframes vhBreathe{ 0%, 18%, 100%{ box-shadow:0 0 26px rgba(6,182,212,.55); } 58%{ box-shadow:0 0 40px rgba(6,182,212,.55), 0 0 70px rgba(251,146,60,.38); } }
+  .hol-emoji{ animation:vhFloat 4.6s ease-in-out infinite; }
+  @keyframes vhFloat{ 0%, 100%{ transform:translateY(0); } 50%{ transform:translateY(-7px); } }
+  .hol-hotels .card{ transition:transform .2s, box-shadow .2s, border-color .2s; }
+  .hol-hotels .card:hover{ transform:translateY(-4px); box-shadow:0 10px 36px rgba(0,0,0,.18); }
+  :root[data-theme="dark"] .hol-hotels .card:hover{ box-shadow:0 10px 36px rgba(0,0,0,.45); }
+  .fx-reveal{ opacity:0; transform:translateY(14px); transition:opacity .45s ease, transform .45s ease; }
+  .fx-reveal.fx-in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce){
+    .hol-cta, .hol-cta::after, .hol-emoji{ animation:none; }
+    .fx-reveal{ opacity:1; transform:none; transition:none; }
+  }
+</style>
 <header class="site-header">
   <div class="container">
     <a href="/" style="text-decoration:none; display:flex; align-items:baseline; gap:10px;">
@@ -182,6 +202,23 @@
     </div>
   </div>
 </section>
+
+<script>
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var els = document.querySelectorAll('.hol-hotels .card, .hol-h2, .hol-band');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('fx-in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (el, i) {
+    el.classList.add('fx-reveal');
+    el.style.transitionDelay = (Math.min(i % 3, 2) * 90) + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
 <footer class="site-footer">
   <div class="container">
     <div class="grid grid-4" style="gap:32px; margin-bottom:32px;">

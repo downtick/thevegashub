@@ -3242,6 +3242,24 @@ def page_halloween():
   .hw-hotels .card:hover{ border-color:#ff7a18; }
   .hw-band{ text-align:center; margin:52px 0 8px; padding:36px 22px; border-radius:16px;
     background:linear-gradient(135deg, rgba(155,48,255,.14), rgba(255,122,24,.14)); border:1px solid rgba(155,48,255,.32); }
+  .hw-cta{ position:relative; overflow:hidden; animation:vhBreathe 3.4s ease-in-out infinite; }
+  .hw-cta::after{ content:""; position:absolute; top:-45%; bottom:-45%; left:-35%; width:34%;
+    transform:skewX(-18deg) translateX(-170%); pointer-events:none;
+    background:linear-gradient(90deg, transparent, rgba(155,48,255,.45) 35%, rgba(255,122,24,.5) 65%, transparent);
+    filter:blur(7px); mix-blend-mode:screen; animation:vhSweep 3.4s ease-in-out infinite; }
+  @keyframes vhSweep{ 0%, 18%{ transform:skewX(-18deg) translateX(-170%); } 62%, 100%{ transform:skewX(-18deg) translateX(560%); } }
+  @keyframes vhBreathe{ 0%, 18%, 100%{ box-shadow:0 0 26px rgba(255,122,24,.45); } 58%{ box-shadow:0 0 40px rgba(255,122,24,.45), 0 0 70px rgba(155,48,255,.45); } }
+  .hw-pumpkin{ animation:vhFloat 4.6s ease-in-out infinite; }
+  @keyframes vhFloat{ 0%, 100%{ transform:translateY(0); } 50%{ transform:translateY(-7px); } }
+  .hw-hotels .card{ transition:transform .2s, box-shadow .2s, border-color .2s; }
+  .hw-hotels .card:hover{ transform:translateY(-4px); box-shadow:0 10px 36px rgba(0,0,0,.18); }
+  :root[data-theme="dark"] .hw-hotels .card:hover{ box-shadow:0 10px 36px rgba(0,0,0,.45); }
+  .fx-reveal{ opacity:0; transform:translateY(14px); transition:opacity .45s ease, transform .45s ease; }
+  .fx-reveal.fx-in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce){
+    .hw-cta, .hw-cta::after, .hw-pumpkin{ animation:none; }
+    .fx-reveal{ opacity:1; transform:none; transition:none; }
+  }
 </style>
 """
 
@@ -3299,6 +3317,22 @@ def page_halloween():
     </div>
   </div>
 </section>
+<script>
+(function () {{
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var els = document.querySelectorAll('.hw-hotels .card, .hw-h2, .hw-band');
+  var io = new IntersectionObserver(function (entries) {{
+    entries.forEach(function (e) {{
+      if (e.isIntersecting) {{ e.target.classList.add('fx-in'); io.unobserve(e.target); }}
+    }});
+  }}, {{ rootMargin: '0px 0px -8% 0px' }});
+  els.forEach(function (el, i) {{
+    el.classList.add('fx-reveal');
+    el.style.transitionDelay = (Math.min(i % 3, 2) * 90) + 'ms';
+    io.observe(el);
+  }});
+}})();
+</script>
 """ + FOOTER
     write("las-vegas-halloween/index.html", html)
 
@@ -3318,7 +3352,7 @@ SEASONAL = [
 
 HOLIDAYS = [
     {
-        "slug": "thanksgiving-in-las-vegas",
+        "slug": "thanksgiving-in-las-vegas", "fx": True,
         "title": "Thanksgiving in Las Vegas 2026 | TheVegasHub",
         "desc": "Thanksgiving in Las Vegas 2026 — the best turkey-day buffets, football at the sportsbooks, Black Friday shopping, and where to stay on the Strip.",
         "h1": "Thanksgiving in Las Vegas", "hero_prefix": "Thanksgiving", "emoji": "🦃",
@@ -3351,7 +3385,7 @@ HOLIDAYS = [
         "close_p": '''Thanksgiving falls four days after the Formula 1 race in 2026, so the city is already in high gear. Stretch the trip into the weekend — the <a href="/things-to-do/bellagio-fountains">Bellagio fountains</a>, a show, or a <a href="/tours">Grand Canyon or Hoover Dam day trip</a> on the Friday while everyone else is shopping. Book the room early. A Thursday-holiday Thanksgiving fills the Strip fast, and every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate.''',
     },
     {
-        "slug": "christmas-in-las-vegas",
+        "slug": "christmas-in-las-vegas", "fx": True,
         "title": "Christmas in Las Vegas 2026 | TheVegasHub",
         "desc": "Christmas in Las Vegas 2026 — holiday light displays, the Bellagio Conservatory, the Cosmopolitan ice rink, shows, and where to stay on the Strip.",
         "h1": "Christmas in Las Vegas", "hero_prefix": "Christmas", "emoji": "🎄",
@@ -3384,7 +3418,7 @@ HOLIDAYS = [
         "close_p": '''The stretch from Christmas to New Year's is one of the busiest weeks of the year on the Strip, and it runs right into the biggest party night of all. Book early, pair your dates with a show, and read our <a href="/new-years-in-las-vegas">New Year's in Las Vegas</a> guide if you're staying through the 31st. Every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate.''',
     },
     {
-        "slug": "new-years-in-las-vegas",
+        "slug": "new-years-in-las-vegas", "fx": True,
         "title": "New Year's in Las Vegas 2026 | TheVegasHub",
         "desc": "New Year's Eve in Las Vegas 2026 — Strip fireworks, the biggest nightclub countdowns, and where to stay for the best midnight view. Book early.",
         "h1": "New Year's in Las Vegas", "hero_prefix": "New Year's", "emoji": "🎆",
@@ -3417,7 +3451,7 @@ HOLIDAYS = [
         "close_p": '''Nothing in Vegas books earlier or sells out harder than New Year's Eve. Rooms, club tables, and dinner reservations all go months ahead, and prices only climb as the date fills. If New Year's on the Strip is the plan, lock the room first and build everything else around it. Every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate, and holiday rates are steep to begin with, so compare the all-in price. Coming for the whole week? Start with our <a href="/christmas-in-las-vegas">Christmas in Las Vegas</a> guide.''',
     },
     {
-        "slug": "valentines-in-las-vegas",
+        "slug": "valentines-in-las-vegas", "fx": True,
         "title": "Valentine's Day in Las Vegas 2027 | TheVegasHub",
         "desc": "Valentine's Day in Las Vegas 2027 — romantic dinners, gondola rides, couples' spas, the best Strip-view suites, and where to stay for the weekend.",
         "h1": "Valentine's Day in Las Vegas", "hero_prefix": "Valentine's Day", "emoji": "💘",
@@ -3450,7 +3484,7 @@ HOLIDAYS = [
         "close_p": '''Valentine's weekend is one of the busiest of the winter on the Strip, and the best dinner reservations go first. Lock the table, then the room, then the show. Our <a href="/where-to-stay-in-las-vegas">where to stay in Las Vegas</a> guide breaks down every area if you want options off the Strip, and every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate, so compare the all-in price.''',
     },
     {
-        "slug": "st-patricks-day-in-las-vegas",
+        "slug": "st-patricks-day-in-las-vegas", "fx": True,
         "title": "St. Patrick's Day in Las Vegas 2027 | TheVegasHub",
         "desc": "St. Patrick's Day in Las Vegas 2027 — Irish pubs, the Fremont Street party, Strip bar crawls, green beer, and where to stay for the weekend.",
         "h1": "St. Patrick's Day in Las Vegas", "hero_prefix": "St. Patrick's Day", "emoji": "☘️",
@@ -3482,7 +3516,7 @@ HOLIDAYS = [
         "close_p": '''With the 17th on a Wednesday, decide whether you're celebrating the weekend before or after — both get busy, and room rates jump on the Saturdays. Book once you pick. Every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate, so compare the all-in price.''',
     },
     {
-        "slug": "spring-break-in-las-vegas",
+        "slug": "spring-break-in-las-vegas", "fx": True,
         "title": "Spring Break in Las Vegas 2027 | TheVegasHub",
         "desc": "Spring Break in Las Vegas 2027 — the first pool parties of the season, dayclubs, warm March weather, budget Strip hotels, and where to stay.",
         "h1": "Spring Break in Las Vegas", "hero_prefix": "Spring Break", "emoji": "🌴",
