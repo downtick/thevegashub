@@ -3312,6 +3312,8 @@ SEASONAL = [
     ("valentines-in-las-vegas",   "Valentine's Day"),
     ("st-patricks-day-in-las-vegas", "St. Patrick's Day"),
     ("spring-break-in-las-vegas", "Spring Break"),
+    ("cinco-de-mayo-in-las-vegas", "Cinco de Mayo"),
+    ("summer-in-las-vegas",       "Summer"),
 ]
 
 HOLIDAYS = [
@@ -3511,6 +3513,72 @@ HOLIDAYS = [
         "close_h2": "Book early for March",
         "close_p": '''Spring break weekends fill up fast, and the dayclub tables and cabanas sell out before the rooms do. Lock the room, then the pool reservations. Every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate, so compare the all-in price, and see our <a href="/things-to-do/best-pools-in-las-vegas">best pools in Las Vegas</a> guide for the full rundown.''',
     },
+    {
+        "slug": "cinco-de-mayo-in-las-vegas", "fx": True,
+        "title": "Cinco de Mayo in Las Vegas 2027 | TheVegasHub",
+        "desc": "Cinco de Mayo in Las Vegas 2027 — the best Mexican restaurants and tequila bars on the Strip, pool-season parties, and where to stay for the fiesta.",
+        "h1": "Cinco de Mayo in Las Vegas", "hero_prefix": "Cinco de Mayo", "emoji": "🌮",
+        "hero_sub": "Cinco de Mayo 2027 falls on a Wednesday, so the party runs all week — great Mexican tables, tequila and mezcal bars, and pools in full swing. Here's where to stay.",
+        "cta": "🎉 Find Your Cinco Hotel",
+        "hero_grad": "radial-gradient(60% 65% at 20% 20%, rgba(236,72,153,.40), transparent 60%), radial-gradient(55% 60% at 82% 28%, rgba(22,163,74,.30), transparent 60%), linear-gradient(160deg,#220613 0%, #12040b 72%)",
+        "hero_border": "rgba(236,72,153,.30)", "glow": "rgba(236,72,153,.5)", "glow2": "rgba(34,197,94,.42)",
+        "title_accent": "#f9a8d4", "btn_bg": "#ec4899", "btn_ink": "#ffffff",
+        "ink": "#be185d", "ink_dark": "#f9a8d4",
+        "pill_border": "rgba(236,72,153,.55)", "pill_bg": "rgba(236,72,153,.10)",
+        "card_border": "rgba(236,72,153,.40)", "card_hover": "#ec4899",
+        "band_grad": "linear-gradient(135deg, rgba(236,72,153,.13), rgba(22,163,74,.11))", "band_border": "rgba(236,72,153,.32)",
+        "intro": "Cinco de Mayo 2027 lands on a Wednesday, and Vegas stretches it across the whole week — the Saturdays on either side party just as hard as the 5th. The Strip has some of the best Mexican restaurants in the country, the tequila and mezcal lists run deep, and early May is prime pool weather. Here's where to eat, drink, and stay.",
+        "sections": [
+            ("The tables worth booking", '''<p>Vegas takes its Mexican food seriously. Javier's at Aria does the upscale room with a tequila wall, Casa Playa at Encore leans coastal Mexican, and Chayo on the LINQ Promenade brings the party patio right onto the Strip. Off-Strip, Tacos El Gordo stays open late for Tijuana-style al pastor, and Lindo Michoacán is the longtime local pick. On Cinco week, every one of them fills up — book the table a week or two ahead, especially for the Saturday seatings.</p>
+<p>For the drinks on their own, the mezcal and tequila bars do Cinco right — flights, palomas, and margaritas far beyond the frozen-machine kind. Most of the big resorts run specials all week, so the crawl finds you.</p>'''),
+            ("Make it a pool day too", '''<p>Early May is some of the best pool weather of the year — mid-80s days before the real summer heat arrives. The <a href="/things-to-do/best-pools-in-las-vegas">resort pools</a> and dayclubs are all open, and the Cinco weekend parties are among the season's biggest. Start at the pool, siesta, then head out for the late seating and the bars. The casinos, bars, and dayclubs are 21-and-up, and IDs get checked.</p>'''),
+        ],
+        "stay_h2": "Where to stay for Cinco de Mayo",
+        "stay_intro": "These six put the best Mexican tables, the tequila bars, and a pool for the morning after within a short walk of your room.",
+        "hotels": [
+            ("aria",           "JAVIER'S",          "Javier's and its tequila wall are downstairs, with a full pool deck and a central base for the rest of the crawl."),
+            ("encore",         "CASA PLAYA",        "Coastal Mexican at Casa Playa, Encore Beach Club in season, and the nicest rooms on the north Strip."),
+            ("flamingo",       "CHAYO · LINQ",      "Chayo's party patio is next door on the LINQ Promenade, with the GO Pool downstairs — the value pick for the week."),
+            ("cosmopolitan",   "CHELSEA POOLS",     "Center-Strip suites, serious cocktail bars in the building, and the Boulevard Pool over the Strip."),
+            ("caesars-palace", "CENTER STRIP",      "Walking distance to a dozen great tables, with the Garden of the Gods pools for the daytime."),
+            ("mgm-grand",      "SOUTH STRIP POOLS", "A huge pool complex for the day parties and plenty of tacos and tequila without leaving the building."),
+        ],
+        "close_h2": "Pick your night, then book",
+        "close_p": '''With the 5th on a Wednesday, decide whether your Cinco is the weekend before, the night itself, or the weekend after — the restaurants and dayclubs are busiest on the Saturdays, and midweek rates are friendlier. Every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate, so compare the all-in price. Planning further into the month? <a href="/events/edc-las-vegas-2027">EDC</a> takes over the city two weekends later.''',
+    },
+    {
+        "slug": "summer-in-las-vegas", "fx": True,
+        "title": "Summer in Las Vegas 2027 | TheVegasHub",
+        "desc": "Summer in Las Vegas 2027 — peak pool season, dayclubs, summer room deals, beating the heat, and where to stay on the Strip from June through August.",
+        "h1": "Summer in Las Vegas", "hero_prefix": "Summer", "emoji": "☀️",
+        "hero_sub": "June through August is peak pool season and the best room-rate season of the year — here's how to plan a Vegas summer, beat the heat, and pick the right hotel.",
+        "cta": "🏖️ Find Your Summer Hotel",
+        "hero_grad": "radial-gradient(60% 65% at 20% 20%, rgba(245,158,11,.38), transparent 60%), radial-gradient(55% 60% at 82% 28%, rgba(6,182,212,.32), transparent 60%), linear-gradient(160deg,#1c1206 0%, #0e0a04 72%)",
+        "hero_border": "rgba(245,158,11,.30)", "glow": "rgba(245,158,11,.5)", "glow2": "rgba(6,182,212,.42)",
+        "title_accent": "#fcd34d", "btn_bg": "#f59e0b", "btn_ink": "#1c1206",
+        "ink": "#b45309", "ink_dark": "#fcd34d",
+        "pill_border": "rgba(245,158,11,.55)", "pill_bg": "rgba(245,158,11,.10)",
+        "card_border": "rgba(245,158,11,.40)", "card_hover": "#f59e0b",
+        "band_grad": "linear-gradient(135deg, rgba(245,158,11,.13), rgba(6,182,212,.12))", "band_border": "rgba(245,158,11,.32)",
+        "intro": "Summer is when Vegas turns into a pool city — every resort deck is open, the dayclubs run all weekend, and the room rates dip to their friendliest of the year, especially midweek. Yes, it's hot. Plan the day around the heat and summer becomes the smartest time to come. Here's how to do it.",
+        "sections": [
+            ("Pool season at its peak", '''<p>From June through August the pools are the main event. Mandalay Bay's beach has real sand and a wave pool, Caesars' Garden of the Gods is a Roman spread of seven pools, and the dayclubs — Encore Beach Club, Wet Republic, Marquee — run headliner DJs every weekend. Cabanas and daybeds book out ahead on summer Saturdays, so reserve those before the flight. Our <a href="/things-to-do/best-pools-in-las-vegas">best pools in Las Vegas</a> guide ranks the whole list.</p>'''),
+            ("Beat the heat like a local", '''<p>July afternoons run 100 to 110 degrees, and the trick is simple: be in the water or indoors from noon to five. Pool in the morning, then the cool stuff — the shows, the Sphere, the museums, the casino floors, and the best happy hours all run in air conditioning. Walk the Strip after dark, when it drops to the 80s and the lights are the whole point. Carry water, use the pedestrian bridges, and never park a rental in the sun without a windshield shade.</p>'''),
+            ("The deal season", '''<p>Summer is the value window on the Strip. Convention traffic slows, and midweek rates in June through August drop well below spring and fall — the same room that's a splurge in October is often an easy yes in July. Sunday through Thursday is the sweet spot. Watch the <a href="/events">events calendar</a>: fight weekends and residency runs still spike prices.</p>'''),
+        ],
+        "stay_h2": "Where to stay for summer",
+        "stay_intro": "In summer, book the pool first and the room comes with it. These six cover the standout decks and the best-value bases.",
+        "hotels": [
+            ("mandalay-bay",   "WAVE POOL · BEACH", "Eleven acres with real sand and a wave pool — the most summer you can get in the desert."),
+            ("caesars-palace", "GARDEN OF THE GODS","Seven pools in a Roman garden, center-Strip, with shaded daybeds for the hottest hours."),
+            ("mgm-grand",      "POOL COMPLEX",      "A lazy river and a huge pool spread for the day, Wet Republic next door for the party."),
+            ("cosmopolitan",   "BOULEVARD POOL",    "A pool deck over the Strip, Marquee Dayclub in season, and the best suites in the center of it all."),
+            ("flamingo",       "GO POOL · VALUE",   "Center-Strip on a summer-deal budget with one of the liveliest pool scenes on the block."),
+            ("luxor",          "BUDGET PICK",       "Summer midweek rates here are some of the lowest on the Strip, with a free tram to Mandalay Bay's beach."),
+        ],
+        "close_h2": "Book midweek and save",
+        "close_p": '''The summer playbook: pick a Sunday-to-Thursday window for the rates, lock the cabana or dayclub tickets for any Saturday plans, and keep the afternoons indoors or in the water. Every hotel adds a nightly <a href="/things-to-do/resort-fees">resort fee</a> of $35 to $55 on top of the rate, so compare the all-in price — and see <a href="/best-time-to-visit-las-vegas">the best time to visit Las Vegas</a> for how summer stacks up against the rest of the year.''',
+    },
 ]
 
 def page_holiday(h):
@@ -3563,6 +3631,49 @@ def page_holiday(h):
     background:{h['band_grad']}; border:1px solid {h['band_border']}; }}
 </style>
 """
+    fx_script = ""
+    if h.get("fx"):
+        # Page FX: neon dual-tone CTA shimmer (theme-colored, not the white sweep),
+        # Miami-style card hover lift, and staggered scroll fade-up reveals.
+        style += f"""<style>
+  .hol-cta{{ position:relative; overflow:hidden; animation:vhBreathe 3.4s ease-in-out infinite; }}
+  .hol-cta::after{{ content:""; position:absolute; top:-45%; bottom:-45%; left:-35%; width:34%;
+    transform:skewX(-18deg) translateX(-170%); pointer-events:none;
+    background:linear-gradient(90deg, transparent, {h['glow2']} 35%, {h['glow']} 65%, transparent);
+    filter:blur(7px); mix-blend-mode:screen; animation:vhSweep 3.4s ease-in-out infinite; }}
+  @keyframes vhSweep{{ 0%, 18%{{ transform:skewX(-18deg) translateX(-170%); }} 62%, 100%{{ transform:skewX(-18deg) translateX(560%); }} }}
+  @keyframes vhBreathe{{ 0%, 18%, 100%{{ box-shadow:0 0 26px {h['glow']}; }} 58%{{ box-shadow:0 0 40px {h['glow']}, 0 0 70px {h['glow2']}; }} }}
+  .hol-emoji{{ animation:vhFloat 4.6s ease-in-out infinite; }}
+  @keyframes vhFloat{{ 0%, 100%{{ transform:translateY(0); }} 50%{{ transform:translateY(-7px); }} }}
+  .hol-hotels .card{{ transition:transform .2s, box-shadow .2s, border-color .2s; }}
+  .hol-hotels .card:hover{{ transform:translateY(-4px); box-shadow:0 10px 36px rgba(0,0,0,.18); }}
+  :root[data-theme="dark"] .hol-hotels .card:hover{{ box-shadow:0 10px 36px rgba(0,0,0,.45); }}
+  .fx-reveal{{ opacity:0; transform:translateY(14px); transition:opacity .45s ease, transform .45s ease; }}
+  .fx-reveal.fx-in{{ opacity:1; transform:none; }}
+  @media (prefers-reduced-motion: reduce){{
+    .hol-cta, .hol-cta::after, .hol-emoji{{ animation:none; }}
+    .fx-reveal{{ opacity:1; transform:none; transition:none; }}
+  }}
+</style>
+"""
+        fx_script = """
+<script>
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var els = document.querySelectorAll('.hol-hotels .card, .hol-h2, .hol-band');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('fx-in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (el, i) {
+    el.classList.add('fx-reveal');
+    el.style.transitionDelay = (Math.min(i % 3, 2) * 90) + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
+"""
 
     html = head(h["title"], h["desc"], f"/{h['slug']}", extra_jsonld=jsonld) + style + HEADER + f"""
 <section class="hol-hero">
@@ -3602,7 +3713,7 @@ def page_holiday(h):
     </div>
   </div>
 </section>
-""" + FOOTER
+""" + fx_script + FOOTER
     write(f"{h['slug']}/index.html", html)
 
 def page_sitemap():
